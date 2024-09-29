@@ -20,7 +20,7 @@ A. Modulation is different but it's still APRS and you can track your devices on
 
 ## Q. I need a tracker only; should I set up an iGate too?
 
-A. If there are LoRa iGates in your neighborhood/area or a LoRa digipeater on a hilltop facing your location, you don't need to set up an iGate. If not, you should purchase a [LightTracker Plus](https://github.com/lightaprs/LightTracker-Plus-1.0) or something else and set up it as an iGate.
+A. If there are LoRa iGates in your neighborhood/area or a LoRa digipeater on a hilltop facing your location, you don't need to set up an iGate. If not, you should purchase a [Light Gateway](https://github.com/lightaprs/LightGateway-1.0) and set up it as an iGate.
 
 ## Q. How can I find LoRa iGates in my area?
 
